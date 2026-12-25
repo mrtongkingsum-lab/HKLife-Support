@@ -1,0 +1,59 @@
+name: Report a bug
+description: Tell us what went wrong in HKLife 香港人生 (報告問題)
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve HKLife. Your GitHub username and everything you post here are **public**. Please do **not** include passwords, real names, email addresses, phone numbers or full save files. 多謝幫手！呢度嘅內容係公開嘅，唔好貼密碼、真名、電郵地址、電話或者完整存檔。
+  - type: input
+    id: version
+    attributes:
+      label: App version (設定入面嘅版本)
+      placeholder: "e.g. 2.1.0 (14)"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and iOS version (裝置型號同 iOS 版本)
+      placeholder: "e.g. iPhone 15, iOS 26.5"
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: Language and screen (語言同畫面)
+      placeholder: "e.g. 繁體中文 — Settings → Save backup"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce (重現步驟)
+      placeholder: "1. Open …\n2. Tap …\n3. …"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected (你預期會點)
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened (實際發生咗咩事)
+    validations:
+      required: true
+  - type: dropdown
+    id: saveRisk
+    attributes:
+      label: Did this affect your save or progress? (有冇影響存檔或進度？)
+      options:
+        - No / 冇
+        - Not sure / 唔確定
+        - Yes, my life or progress is lost or wrong / 係，人生或進度唔見咗或者唔啱
+    validations:
+      required: true
