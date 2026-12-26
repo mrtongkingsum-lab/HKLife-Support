@@ -1,32 +1,27 @@
 name: Privacy / data request
-description: Ask about access to or deletion of records linked to your installation ID (私隱／資料要求)
+description: Ask about local data, backups or privacy without sharing identifiers (私隱／資料要求)
 title: "[Privacy] "
 labels: ["privacy"]
 body:
   - type: markdown
     attributes:
       value: |
-        Use this form to ask about retention, access or deletion of records linked to your Installation ID. **Post only the Installation ID** (Settings → Privacy policy & support). Do not post your name, email address, phone number or save file — they are public here. 只係貼安裝 ID；唔好貼真名、電郵、電話或存檔，呢度係公開嘅。
-  - type: input
-    id: installid
-    attributes:
-      label: Installation ID (安裝 ID)
-      placeholder: "shown in Settings → Privacy policy & support"
-    validations:
-      required: true
+        **This form is public.** Do not post your installation ID, name, contact information, screenshots with private details or game saves. HKLife does not receive your game records. Ask general questions only.
+        **呢份表格係公開嘅。** 唔好填安裝 ID、姓名、聯絡資料，亦唔好上載有私人資料嘅截圖或存檔。HKLife 唔會收到你嘅遊戲紀錄。只限一般查詢。
   - type: dropdown
     id: request
     attributes:
-      label: What are you asking for? (你想要求咩？)
+      label: What would you like help with? (想查詢咩？)
       options:
-        - Delete records linked to this ID / 刪除同呢個 ID 相連嘅紀錄
-        - Tell me what is kept about this ID / 話我知保留咗啲咩
-        - Stop analytics or leaderboard use / 停止統計或排行榜用途
+        - What is kept on my device? / 本機儲存咗咩？
+        - Removing local data / 刪除本機資料
+        - Managing exported backups / 管理備份
+        - Privacy of shared content / 分享內容嘅私隱
         - Something else / 其他
     validations:
       required: true
   - type: textarea
     id: details
     attributes:
-      label: Anything else? (其他資料 — 唔好包括個人資料)
-      placeholder: "Optional / 可選"
+      label: Question (問題)
+      placeholder: "No personal details, IDs or files / 請勿提供個人資料、ID 或檔案"
